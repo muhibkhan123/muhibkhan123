@@ -110,7 +110,7 @@ graph LR
  
   <p>
     📍 Village khurrgai, Domel, Bannu, Pakistan <br />
-    📧 <a href="mailto:muhib7199@gmail.com">muhib7199@gmail.com</a> | 📞 +92-313-9242996 / +92-334-3737061
+    📧 <a href="mailto:muhib7199@gmail.com">muhib7199@gmail.com</a> | 📞 +92-334-3737061
   </p>
 </div>
 
