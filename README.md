@@ -91,7 +91,7 @@ graph LR
     
 </div>
 <p align="center">
-  📱 Phone: 0313-9242996 / 0334-3737061
+  📱 Phone:  0334-3737061
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=muhibkhan123&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views"/>
